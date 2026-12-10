@@ -125,7 +125,7 @@
   <rect x="197" y="63" rx="2" ry="2" width="11" height="11" fill="#161b22" opacity="0"><title>0 contributions on 2026-03-03</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.434s" fill="freeze"/></rect>
   <rect x="197" y="76" rx="2" ry="2" width="11" height="11" fill="#161b22" opacity="0"><title>0 contributions on 2026-03-04</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.466s" fill="freeze"/></rect>
   <rect x="197" y="89" rx="2" ry="2" width="11" height="11" fill="#0e4429" opacity="0"><title>1 contribution on 2026-03-05</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.497s" fill="freeze"/></rect>
-  <rect x="197" y="102" rx="2" ry="2" width="11" height="11" fill="#0e4429" opacity="0"><title>4 contributions on 2026-03-06</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.528s" fill="freeze"/></rect>
+  <rect x="197" y="102" rx="2" ry="2" width="11" height="11" fill="#0e4429" opacity="0"><title>3 contributions on 2026-03-06</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.528s" fill="freeze"/></rect>
   <rect x="197" y="115" rx="2" ry="2" width="11" height="11" fill="#0e4429" opacity="0"><title>6 contributions on 2026-03-07</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.559s" fill="freeze"/></rect>
   <rect x="197" y="128" rx="2" ry="2" width="11" height="11" fill="#0e4429" opacity="0"><title>8 contributions on 2026-03-08</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.59s" fill="freeze"/></rect>
   <rect x="210" y="50" rx="2" ry="2" width="11" height="11" fill="#161b22" opacity="0"><title>0 contributions on 2026-03-09</title><animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.434s" fill="freeze"/></rect>
@@ -409,11 +409,11 @@
   <rect class="cell" x="661" y="151" width="11" height="11" fill="#39d353"/>
   <rect class="cell" x="674" y="151" width="11" height="11" fill="#69f0a0"/>
   <text x="689" y="161" class="legend-lbl">More</text>
-  <text x="92" y="180" text-anchor="middle" class="stat-val">3,102</text>
+  <text x="92" y="180" text-anchor="middle" class="stat-val">3,122</text>
   <text x="92" y="193" text-anchor="middle" class="stat-lbl">contributions</text>
-  <text x="276" y="180" text-anchor="middle" class="stat-val">143d</text>
+  <text x="276" y="180" text-anchor="middle" class="stat-val">144d</text>
   <text x="276" y="193" text-anchor="middle" class="stat-lbl">current streak</text>
-  <text x="460" y="180" text-anchor="middle" class="stat-val">143d</text>
+  <text x="460" y="180" text-anchor="middle" class="stat-val">144d</text>
   <text x="460" y="193" text-anchor="middle" class="stat-lbl">longest streak</text>
   <text x="644" y="180" text-anchor="middle" class="stat-val">330</text>
   <text x="644" y="193" text-anchor="middle" class="stat-lbl">best day (2026-05-23)</text>

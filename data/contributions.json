@@ -1,10 +1,10 @@
 {
   "username": "atul-upadhyay-7",
-  "fetched_at": "2026-12-26T13:24:45.928930Z",
+  "fetched_at": "2026-12-27T13:35:48.785981Z",
   "stats": {
-    "total": 3606,
-    "current_streak": 160,
-    "longest_streak": 160,
+    "total": 3611,
+    "current_streak": 161,
+    "longest_streak": 161,
     "best_day": {
       "date": "2026-05-23",
       "level": 4,
@@ -23,45 +23,10 @@
       "2026-09": 57,
       "2026-10": 292,
       "2026-11": 307,
-      "2026-12": 584
+      "2026-12": 589
     }
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "level": 0,
@@ -1880,7 +1845,12 @@
     {
       "date": "2026-12-26",
       "level": 1,
-      "count": 2
+      "count": 6
+    },
+    {
+      "date": "2026-12-27",
+      "level": 1,
+      "count": 1
     }
   ]
 }
